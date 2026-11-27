@@ -20,6 +20,8 @@
 
 ### Outreach / Blogposts / Interviews / Podcasts
 
+1. **ECMWF Training in Helsinki on Climate DT data for Baltic and Nordic member states**, [link to blog post](https://destine.ecmwf.int/news/climate-dt-workshop-held-in-helsinki-for-nordic-and-baltic-states/)
+
 1. **DestinE team at WCRP's global hackathon**, [blog post](https://destine.ecmwf.int/news/destination-earth-team-advances-climate-digital-twin-science-at-global-km-scale-hackathon/)
 
 1. **Final hackathon video for nextGEMS project**, [link to video including my statements](https://nextgems-h2020.eu/media-library/?medium_id=1993)
@@ -85,8 +87,6 @@
 1. Raj, J., Mohino, E., Rodríguez-Fonseca, B., Losada, T., **Rackow, T.**, and Becker, T.: **Projected changes in African Easterly Waves and rainfall events in West Africa with kilometre-scale global coupled simulations**, EGUsphere, [preprint link](https://doi.org/10.5194/egusphere-2026-2879), 2026.
 
 1. Jakub L. Nowak, **Thomas Rackow**, Calum Scullion, Daisuke Takasuka, and Bjorn Stevens: **Mesoscale structure and albedo of stratocumulus clouds in global storm-resolving models**, submitted to JGR: Atmospheres
-
-1. Mitchell Bushuk, David B. Bonan, Stephen M. Griffies, William Gregory, Yongfei Zhang, Bill Hurlin, Yan-Ting Chen, **Thomas Rackow**, and Helge F. Goessling: **Historical and projected Antarctic sea ice trends across high-resolution coupled model hierarchies**, submitted to Geophysical Research Letters
 
 1. **Rackow, T.**, Koldunov, N., Lessig, C., Sandu, I., Alexe, M., Chantry, M., Clare, M., Dramsch, J., Pappenberger, F., Pedruzo-Bagazgoitia, X., Tietsche, S., and Jung, T: **Robustness of AI-based weather forecasts in a changing climate**, preprint on [arXiv](
 https://doi.org/10.48550/arXiv.2409.18529)
