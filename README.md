@@ -82,6 +82,8 @@
 
 ### Submitted publications
 
+1. Koldunov, A., Danilov, S., Koldunov, N., Beyer, S., **Rackow, T.**, Cheedela, S. K., Müller, V., Sidorenko, D., Klocke, D., Ortega, P., Batlle Martin, M., Wedi, N., Kiszler, T., and Jung, T.: **Mesoscale eddies in kilometre-scale coupled simulations of the Destination Earth Climate Digital Twin: a multi-model evaluation of IFS-FESOM2.5, IFS-NEMO4.0.7 and ICON 2025.04 against satellite altimetry**, [preprint on EGUsphere](https://doi.org/10.5194/egusphere-2026-6349)
+
 1. Renu Singh, Robert Brunstein, Antonia Anna Jost, **Thomas Rackow**, Claire Monteleoni, Yana Hasson, Christian Lessig, and Guillaume Couairon: **Evaluating Skill and Stability of ArchesWeather and ArchesWeatherGen under Multi-Decadal Climate Simulations**, [preprint on EGUSphere](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3782/), [arXiv](https://doi.org/10.48550/arXiv.2605.29976)
 
 1. Raj, J., Mohino, E., Rodríguez-Fonseca, B., Losada, T., **Rackow, T.**, and Becker, T.: **Projected changes in African Easterly Waves and rainfall events in West Africa with kilometre-scale global coupled simulations**, EGUsphere, [preprint link](https://doi.org/10.5194/egusphere-2026-2879), 2026.
@@ -109,11 +111,9 @@ https://doi.org/10.48550/arXiv.2409.18529)
 
 2. Simon F. Reifenberg, Laurent Bertino, Ed Blockley, Frederic Dupont, Ruediger Gerdes, Robert W. Grumbine, Maren Friele Grung, Yukie Hata, Mario Hoppmann, Shabnam Jafarikhasragh, Thomas Krumpen, Jean-Francois Lemieux, Stephanie Leroux, Valentin Ludwig, Francois Massonet, Malte Mueller, Cyril Palerme, **Thomas Rackow**, Pierre Rampal, Till Andreas Soya Rasmussen, Mads Hvid Ribergaard, Ignatius Rigor, Amy Solomon, Steffen Tietsche, Timothy Williams, Helge F. Goessling: **Data from the Sea Ice Drift Forecast Experiment (SIDFEx, 2017-2025): A multi-method forecast collection**, in prep. for Nature Scientific Data
 
-3. Koldunov, A., Danilov, S., Koldunov, N., Beyer, S., **Rackow, T.**, Cheedela, S. K., Müller, V., Sidorenko, D., Klocke, D., Ortega, P., Batlle Martin, M., Wedi, N., Kiszler, T., and Jung, T.: **Mesoscale eddies in the km-scale coupled simulations of the Destination Earth Climate Digital Twin: a multi-model validation against satellite altimetry**, in prep.
+3. Ortega, P., Rocha Monteiro, N., Batlle Martín, M., Keller, K., Hall, H., Acosta, M., Alerany Solé, M., Arumií-Planas, C., Axness, M., Bretonnière, P.-A., Castrillo, M., Correal, V., Dimdore-Miles, O., Donat, M., Gaya-Àvila, A., Ghosh, S., González, I., Hearne, S., Kuznetsova, D., Lapin, V., De Luca, P., Maraldi, B., Martiín-Martiínez, E., Paronuzzi, S., Peña, C., Sánchez Lorente, Á., Saurral, R. I., van Thielen, G., Tourigny, E., You, C., Wagner, I., Doblas-Reyes, F. J., Aengenheyster, M., Anton, L., Caprioli, S., Davini, P., von Hardenberg, J., Milinski, S., Murray-Watson, R., Nurisso, M., Pedruzo Bagazgoitia, X., Pelletier, C., **Rackow, T.**, et al.: **A hierarchy of high-resolution IFS-NEMO configurations for assessing recent and future climate**, in prep.
 
-4. Ortega, P., Rocha Monteiro, N., Batlle Martín, M., Keller, K., Hall, H., Acosta, M., Alerany Solé, M., Arumií-Planas, C., Axness, M., Bretonnière, P.-A., Castrillo, M., Correal, V., Dimdore-Miles, O., Donat, M., Gaya-Àvila, A., Ghosh, S., González, I., Hearne, S., Kuznetsova, D., Lapin, V., De Luca, P., Maraldi, B., Martiín-Martiínez, E., Paronuzzi, S., Peña, C., Sánchez Lorente, Á., Saurral, R. I., van Thielen, G., Tourigny, E., You, C., Wagner, I., Doblas-Reyes, F. J., Aengenheyster, M., Anton, L., Caprioli, S., Davini, P., von Hardenberg, J., Milinski, S., Murray-Watson, R., Nurisso, M., Pedruzo Bagazgoitia, X., Pelletier, C., **Rackow, T.**, et al.: **A hierarchy of high-resolution IFS-NEMO configurations for assessing recent and future climate**, in prep.
-
-5. Miyakawa, T., Klocke, D., Ziemen, F., Duras, J., Auger, L., Bergemann, M., McTaggart-Cowan, R., Putman, W., Dueben, P., **Rackow, T.**, Judt, F., Suematsu, T., Harris, L., Khairoutdinov, M., Caldwell, P., Vidale, P. L., Wedi, N., Stephan, C., Terai, C. R., Vanniere, B., Li, J., Zhang, Y., Satoh, M., and Stevens, B.: **DYAMOND-Winter**, in prep.
+4. Miyakawa, T., Klocke, D., Ziemen, F., Duras, J., Auger, L., Bergemann, M., McTaggart-Cowan, R., Putman, W., Dueben, P., **Rackow, T.**, Judt, F., Suematsu, T., Harris, L., Khairoutdinov, M., Caldwell, P., Vidale, P. L., Wedi, N., Stephan, C., Terai, C. R., Vanniere, B., Li, J., Zhang, Y., Satoh, M., and Stevens, B.: **DYAMOND-Winter**, in prep.
 
 
 ### Peer-reviewed publications
